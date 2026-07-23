@@ -76,3 +76,4 @@
 ### :chart_with_upwards_trend: Production Tools `Mostly managing after deployment`
 - Opbeat `Performance monitoring for developers` - https://opbeat.com/
 - Server Logs - https://www.datadoghq.com
+- Apstal `AI-powered web analytics with session replay and AI chat` - https://apstal.com
